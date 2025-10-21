@@ -1,7 +1,3 @@
-/*
-Generate all conversions when the user clicks "Convert"
-Round the numbers down to three decimal places
-*/
 const convertBtn = document.getElementById("convert-btn");
 const lengthEl = document.getElementById("length");
 const volumeEl = document.getElementById("volume");
